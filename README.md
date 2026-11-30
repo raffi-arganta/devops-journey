@@ -4,3 +4,4 @@ Latihan push ketiga
 - Hari 4: proses, service (systemd), journalctl, dan konfigurasi SSH
 - Hari 5: cron (crontab -e, crontab -l) dan membaca error permission (sudo)
 - Hari 6: variabel, argumen ($1, $#), dan if untuk cek disk
+- Hari 7: health check sederhana yang menggabungkan cek disk dan SSH
