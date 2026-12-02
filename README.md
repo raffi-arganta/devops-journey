@@ -5,3 +5,5 @@ Latihan push ketiga
 - Hari 5: cron (crontab -e, crontab -l) dan membaca error permission (sudo)
 - Hari 6: variabel, argumen ($1, $#), dan if untuk cek disk
 - Hari 7: health check sederhana yang menggabungkan cek disk dan SSH
+- Hari 8: kill, kill -9, sed, awk
+- Hari 9: SSH key (ssh-keygen, ssh-copy-id, ssh localhost tanpa password)
