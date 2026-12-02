@@ -7,3 +7,4 @@ Latihan push ketiga
 - Hari 7: health check sederhana yang menggabungkan cek disk dan SSH
 - Hari 8: kill, kill -9, sed, awk
 - Hari 9: SSH key (ssh-keygen, ssh-copy-id, ssh localhost tanpa password)
+- Hari 10: cron menjalankan health-check.sh tiap 5 menit, hasil ke ~/health-log.txt
