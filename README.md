@@ -8,3 +8,4 @@ Latihan push ketiga
 - Hari 8: kill, kill -9, sed, awk
 - Hari 9: SSH key (ssh-keygen, ssh-copy-id, ssh localhost tanpa password)
 - Hari 10: cron menjalankan health-check.sh tiap 5 menit, hasil ke ~/health-log.txt
+- Networking: IP (ip a), DNS (dig), HTTP (curl -I), koneksi TCP (ss -tn), urutan troubleshooting DNS -> TCP -> HTTP
