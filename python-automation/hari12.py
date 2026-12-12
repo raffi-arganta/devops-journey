@@ -61,3 +61,6 @@ total, used, free = shutil.disk_usage("/")
 persen = used / total * 100
 status = cek_disk(persen)
 print(f"Disk /: {round(persen, 1)}% {status}")
+
+print(int("abc"))
+
