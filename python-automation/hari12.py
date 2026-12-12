@@ -55,3 +55,9 @@ for line in log:
 	level = line.split()[2]
 	if level == "ERROR":
 	   print(line)
+
+import shutil
+total, used, free = shutil.disk_usage("/")
+persen = used / total * 100
+status = cek_disk(persen)
+print(f"Disk /: {round(persen, 1)}% {status}")
