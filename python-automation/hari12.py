@@ -14,3 +14,22 @@ def server_bermasalah(servers):
     return hasil
 
 print(server_bermasalah(servers))
+
+def diagnosa(dns_ok, tcp_ok, http_status):
+    if not dns_ok:
+        return "Masalah DNS" 
+    elif not tcp_ok:
+        return "Masalah TCP (Connection refused / port tertutup)"
+    elif http_status == 301:
+        return "Redirect, cek HTTPS"
+    elif http_status == 200:
+        return "OK"
+    else:
+        return f"Masalah HTTP: {http_status}"
+
+print(diagnosa(False, False, 0))
+print(diagnosa(True, False, 0))
+print(diagnosa(True, True, 301))
+print(diagnosa(True, True, 200))
+print(diagnosa(True, True, 502))
+
