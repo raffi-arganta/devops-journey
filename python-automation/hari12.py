@@ -33,3 +33,25 @@ print(diagnosa(True, True, 301))
 print(diagnosa(True, True, 200))
 print(diagnosa(True, True, 502))
 
+log = [
+    "2026-12-08 10:01:02 INFO  service started",
+    "2026-12-08 10:02:15 ERROR ssh connection refused",
+    "2026-12-08 10:03:40 WARN  disk 85%",
+    "2026-12-08 10:04:11 ERROR timeout on web-02",
+]
+
+counts = {}
+
+for line in log:
+    level = line.split()[2]
+    if level in counts:
+        counts[level] = counts[level] + 1
+    else:
+        counts[level] = 1
+
+print(counts)
+
+for line in log:
+	level = line.split()[2]
+	if level == "ERROR":
+	   print(line)
